@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llama-index-tools-odile-gate"
+version = "0.1.0"
+description = "LlamaIndex tools for scoped API requests and approval checks through Odile Gate"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["llama-index-core>=0.14.26,<0.15", "httpx>=0.27,<1", "pydantic>=2.7,<3"]
+license = "MIT"
+authors = [{name="Odile Labs", email="hello@odilelabs.com"}]
+keywords = ["llama-index", "llamaindex", "agents", "odile", "tools"]
+
+[project.urls]
+Homepage = "https://gate.odilelabs.com"
+Repository = "https://github.com/tolga-boop/llama-index-tools-odile-gate"
+Documentation = "https://github.com/tolga-boop/llama-index-tools-odile-gate#readme"
+
+[tool.setuptools]
+packages = ["llama_index.tools.odile_gate"]
