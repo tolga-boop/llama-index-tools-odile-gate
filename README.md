@@ -1,5 +1,8 @@
 # Odile Gate for LlamaIndex
 
+**Watch one model for 30 days.** A request can pass your permission checks and still put a batch over budget. [Compare model costs free](https://splitfetch.com/models) or [set up a SplitFetch budget watch](https://splitfetch.com/workspace?pkg=pypi-llama-index-tools-odile-gate#watchdog). A one-time $5 buys 100 credits for one watch. Review daily estimates in your workspace. Public rates only. No access to your bill, automatic blocking or renewal. The link identifies this package at checkout. Installing it sends no referral and starts no purchase.
+
+
 Give a support agent permission to update one ticket for one customer. Your application binds the exact API request. [Odile Gate](https://gate.odilelabs.com/docs) checks the request against its app policy and scoped run. The agent receives native LlamaIndex FunctionTools.
 
 ## Try customer isolation
